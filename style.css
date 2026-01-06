@@ -1,0 +1,81 @@
+/* 
+  QR Code Component
+  Challenge Frontend Mentor
+  Author: Juste AGBO
+*/
+
+/* =========================
+   Import de la police
+   ========================= */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap');
+
+/* =========================
+   Réinitialisation de base
+   ========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =========================
+   Styles globaux
+   ========================= */
+body {
+  font-family: 'Outfit', sans-serif;
+  background-color: hsl(212, 45%, 89%);
+  min-height: 100vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* =========================
+   Conteneur principal
+   ========================= */
+.container {
+  padding: 1rem;
+}
+
+/* =========================
+   Carte QR
+   ========================= */
+.card {
+  background-color: hsl(0, 0%, 100%);
+  border-radius: 20px;
+  padding: 1rem;
+
+  max-width: 320px;
+  text-align: center;
+
+  box-shadow: 0 20px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* =========================
+   Image QR
+   ========================= */
+.qr-image {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 1.5rem;
+}
+
+/* =========================
+   Titre
+   ========================= */
+.title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: hsl(218, 44%, 22%);
+  margin-bottom: 1rem;
+}
+
+/* =========================
+   Description
+   ========================= */
+.description {
+  font-size: 0.9375rem;
+  color: hsl(220, 15%, 55%);
+  line-height: 1.4;
+}
